@@ -1,0 +1,21 @@
+{
+  "experiment": "CACD-E1-CONFIRMATORY-V2",
+  "status": "PREPARED_PENDING_FINAL_APPROVAL",
+  "semantic_validation_method": "AI-assisted semantic adjudication",
+  "semantic_validation_completed": true,
+  "human_validation_completed": false,
+  "author_approval_completed": false,
+  "protocol_frozen": false,
+  "generation_authorized": false,
+  "tasks": 100,
+  "retained_generations": 800000,
+  "physical_generations": 832000,
+  "source_hashes": {
+    "artifacts/E1_AI_semantic_adjudication.csv": "0bcb5595454d5e7675368b58b7f9ac8014aca9ee74d633ca78bbb699463b1459",
+    "artifacts/E1_AI_semantic_review_summary.json": "490fea9847a87ac6443e937aa76b8be95ebdc3786dba9c1b8a34a37cac4ca8cc",
+    "protocol/E1_STATISTICAL_ANALYSIS_PLAN_V2.json": "4a3e72ef0feaf221b5057ce7cd7e700b145bc23df0b841ac3a5951849f985916",
+    "protocol/E1_STATISTICAL_ANALYSIS_PLAN_V3.json": "1c0624d36f96a3189ff94c810908d6d9f2185575be757723274751adac3be0cc",
+    "src/e1_confirmatory_runner_v2.py": "6aaba24156bd233e264e70b349b52970210562c6a3e7471ec525bae7541a3231",
+    "src/e1_confirmatory_runner_v3.py": "74d67bc8b3a252aa565e3b5b0ec3f2b360e825a2af9d83e8e07a660b9ac01598"
+  }
+}

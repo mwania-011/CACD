@@ -1,0 +1,27 @@
+{
+  "status": "DESCRIPTIVE_WEIGHTED_AGREEMENT_WITH_SUBMITTED_ADJUDICATED_LITERAL_LABELS",
+  "sample_size": 640,
+  "strata": 16,
+  "weight_mass": 3839999.999999998,
+  "weighted_confusion": {
+    "TP": 2107534.0000000093,
+    "TN": 1732465.99999999,
+    "FP": 0,
+    "FN": 0
+  },
+  "unweighted_confusion": {
+    "TP": 320,
+    "TN": 320,
+    "FP": 0,
+    "FN": 0
+  },
+  "weighted_accuracy": 1.0000000000000002,
+  "weighted_sensitivity": 1.0,
+  "weighted_specificity": 1.0,
+  "weighted_pre_adjudication_literal_agreement": 0.9848448111979164,
+  "weighted_pre_adjudication_semantic_agreement": 0.9794051822916664,
+  "adjudicated_disputed_rows": 11,
+  "unresolved_semantic_rows": 1,
+  "independent_human_attestation_verified": false,
+  "scope": "Descriptive identifier-mention agreement on the stratified reviewed sample; not a general semantic validation or proof of human reviewer identity."
+}

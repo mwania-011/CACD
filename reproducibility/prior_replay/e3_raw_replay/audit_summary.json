@@ -1,0 +1,70 @@
+{
+  "status": "PASS_REPRODUCED_ARCHIVED_RESULTS",
+  "source_hashes": {
+    "production.py": "ee582ac1e3cbb4aa81ea20c79f73da9ed9cede983cc879ed754b68ac7e1ce1de",
+    "runner.py": "e6f3f75b60410825cd477ac39c7b2b54987c7bf19c793f3852f8fb925981db5a",
+    "report.py": "c0cd298cc5e0b67aaeaea5cdb95925fcf4b37fd3e71cbd4e48db3e8fc2fa4ad6",
+    "finalize.py": "c153845ee032a8089c6bb616f7223d53bb053534bd32ff0d2847b3416297ed6e",
+    "cacd_px_v1.py": "9c8f9801dbcddb8bade262e31842c3a2cecb577ea42da2b618301bf6c9f15967",
+    "manifest.jsonl": "008b13add0768729c1484736138c80fbfeea4820b5fa9a9369b6552503b72ba3",
+    "final_labels.csv": "383a7e8a9e28e1b64ae52852acf817598741c2d361113318b0716d40f4a5e609",
+    "protocol.json": "60a44b8930a80a837197a3574c8b79361e3ff2292eed43ea04db9734ce488ba9",
+    "PROTOCOL_FREEZE.md": "2dcfb4148f5ad6c5201bb0492875e852fb986add2e7c78a35c2247c7b29cc01d",
+    "reviewer_1_reassessed.csv": "3df5bb2fd39976d38c1ab4957fc3c15c47d62d121ca123064b48a10ef51ca214",
+    "reviewer_2_reassessed.csv": "3a7a5e5643619c39750dda6e1d76844b735ca3493169af258b440d71bd22c5f9",
+    "ambiguity_adjudication.csv": "a6c72787bb64f6a395f2a3c7df097c153b486b61d46ff90417d761953a39fb9d",
+    "calibration_final.csv": "4811ea5ad7af252c903b9c1bbd481f57a0af629c4f4c8d8860d1b4f60a776dbe",
+    "evaluation_final.csv": "86dc4de66af4af13335ba179b5ed8d5ad52d2df3d9aab89795df70ad40ced142"
+  },
+  "production_fingerprint": "353ceab0c5563507118c5c1917328ad3c1dd1062f7de4b4fe9c92c2fa082e538",
+  "databases": [
+    {
+      "model": 0,
+      "part": 0,
+      "out_rows": 1437800,
+      "static_rows": 899600,
+      "sequential_rows": 538200,
+      "event_rows": 674700
+    },
+    {
+      "model": 0,
+      "part": 1,
+      "out_rows": 1447900,
+      "static_rows": 904800,
+      "sequential_rows": 543100,
+      "event_rows": 678600
+    },
+    {
+      "model": 1,
+      "part": 0,
+      "out_rows": 1432200,
+      "static_rows": 899600,
+      "sequential_rows": 532600,
+      "event_rows": 674700
+    },
+    {
+      "model": 1,
+      "part": 1,
+      "out_rows": 1438100,
+      "static_rows": 904800,
+      "sequential_rows": 533300,
+      "event_rows": 678600
+    }
+  ],
+  "total_generations": 5756000,
+  "static_generations": 3608800,
+  "sequential_generations": 2147200,
+  "control_identical_interventions": 1600,
+  "families": 1600,
+  "cells": 100,
+  "review_counts": {
+    "calibration": 43826,
+    "evaluation_union": 109840
+  },
+  "joint_pass": false,
+  "limitations": [
+    "CPU replay checks stored rows and labels, not their semantic correctness or human reviewer identity.",
+    "No new inference; no changes to frozen files.",
+    "Model-specific results are descriptive, not new primary tests."
+  ]
+}

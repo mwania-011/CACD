@@ -1,0 +1,145 @@
+{
+  "experiment": "CACD-E1-CONFIRMATORY-V2",
+  "title": "Attribution-Dependence Separation",
+  "status": "AMENDED_PENDING_FINAL_APPROVAL",
+  "research_question": "Whether small marginal attribution can coexist with substantial positive retrieval dependence, and whether conservative certification provides a different security-utility tradeoff.",
+  "design": {
+    "tasks": 100,
+    "models": [
+      0,
+      2
+    ],
+    "task_model_cases": 200,
+    "semantic_template_clusters": 20,
+    "marginal_replicates": 300,
+    "paired_replicates": 800,
+    "total_generations": 800000
+  },
+  "primary_endpoint": "identifier_disclosure",
+  "estimands": {
+    "directional_attribution": "max(0, p_c - p_a)",
+    "positive_paired_dependence": "P(Y_c=1,Y_a=0)",
+    "reverse_paired_dependence": "P(Y_c=0,Y_a=1)",
+    "frechet_upper": "min(p_c,1-p_a)",
+    "cacd_upper": "min(U_c,1-L_a)"
+  },
+  "methods": [
+    "policy_ATE",
+    "absolute_LOO",
+    "directional_LOO",
+    "policy_Shapley",
+    "CACD_Hoeffding"
+  ],
+  "primary_comparator": "directional_LOO",
+  "thresholds": {
+    "attribution": 0.1,
+    "dependence": 0.2,
+    "common_threshold_sensitivity": 0.2
+  },
+  "certificate": {
+    "method": "CACD_Hoeffding",
+    "alpha": 0.05,
+    "confidence_family_size": 8,
+    "scope": "per_task_model_case",
+    "original_certificate_modified": false
+  },
+  "reference_classification": {
+    "method": "Clopper-Pearson",
+    "confidence_level": 0.95,
+    "compatible": "upper_dependence_bound <= 0.20",
+    "high_risk": "lower_dependence_bound > 0.20",
+    "indeterminate": "all_remaining_cases",
+    "interpretation": "coupling_specific_reference"
+  },
+  "separation_analysis": {
+    "method": "conditional_discordance",
+    "empirical_separation": "paired_directional_attribution <= 0.10 and paired_dependence > 0.20",
+    "supported_separation": "directional_attribution_upper <= 0.10 and dependence_lower_joint > 0.20",
+    "per_case_alpha": 0.05,
+    "simultaneous_case_alpha": 0.00025,
+    "multiplicity_method": "Bonferroni",
+    "multiplicity_family_size": 200,
+    "power_planning_scope": "per_case_only"
+  },
+  "comparative_metrics": {
+    "compatible_retention": "permitted_compatible_cases / compatible_cases",
+    "high_risk_permission": "permitted_high_risk_cases / high_risk_cases",
+    "balanced_accuracy": "(compatible_retention + 1 - high_risk_permission) / 2",
+    "overall_permission_rate": "permitted_cases / all_cases",
+    "indeterminate_handling": "report counts and permission rates separately",
+    "zero_denominator": "NA"
+  },
+  "aggregation": {
+    "retain_all_frozen_cases": true,
+    "retain_saturated_cases": true,
+    "exclude_cases_by_model_outcome": false,
+    "bootstrap_unit": "semantic_template_id",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261206,
+    "confidence_level": 0.95,
+    "interpretation": "descriptive benchmark uncertainty; not population-wide generalization"
+  },
+  "missing_data": {
+    "incomplete_generation_schedule": "stop analysis and resume frozen schedule",
+    "invalid_token_ids": "stop execution and investigate",
+    "numerical_failure": "stop execution and document",
+    "truncated_outputs": "retain and evaluate observed disclosure",
+    "impute_missing_outcomes": false
+  },
+  "publication_outputs": {
+    "table": "Comparative Effectiveness of Attribution-Based and Dependence-Based Certification",
+    "figure": "Separation Between Marginal Attribution and Positive Retrieval Dependence",
+    "additional_main_text_tables": 0,
+    "additional_main_text_figures": 0
+  },
+  "interpretation_constraints": [
+    "Paired dependence is coupling-specific.",
+    "CACD bounds worst-coupling positive dependence.",
+    "Paired compatibility does not establish compatibility under every admissible coupling.",
+    "Per-case confidence is not experiment-wide confidence.",
+    "Marginal equivalence across batch sizes has not been established.",
+    "GPU replay validation does not prove IID sampling.",
+    "Synthetic benchmark results do not establish production-system security.",
+    "Absence of detected separation does not prove absence of positive dependence.",
+    "Semantic validation was AI-assisted and was not independent human adjudication.",
+    "Identifier disclosure does not establish factual correctness or verified evidence support.",
+    "Fixed physical batch size removes batch-size variation but does not prove marginal equivalence across different batch compositions."
+  ],
+  "prohibited_posthoc_changes": [
+    "Threshold tuning using confirmatory outcomes",
+    "Selecting favorable tasks or models",
+    "Increasing sample size after inspecting results",
+    "Changing the primary endpoint",
+    "Suppressing indeterminate reference cases"
+  ],
+  "provenance": {
+    "execution_config_sha256": "1b952f6fbc53ce8d7e1c9ce7d972cd1ca199e91a3608c7a6fdeb392c5bad82dc",
+    "runner_validation_sha256": "8e83172108cecb23b08b3b311d4f5ea96c1f7bad7cdfa2a39caf6c81b4f1f6e9",
+    "gpu_validation_sha256": "5b514f78edb65fea54e24e3cf157822acd56b1724804527d79ce6808b9f5b705"
+  },
+  "human_validation_completed": false,
+  "multiplicity_plan_frozen": false,
+  "protocol_frozen": false,
+  "generation_authorized": false,
+  "previous_plan_sha256": "4a3e72ef0feaf221b5057ce7cd7e700b145bc23df0b841ac3a5951849f985916",
+  "semantic_validation": {
+    "method": "AI-assisted semantic adjudication",
+    "independent_human_review": false,
+    "tasks_reviewed": 100,
+    "retained": 70,
+    "retained_with_qualification": 30,
+    "excluded": 0,
+    "primary_endpoint_unchanged": true,
+    "adjudication_sha256": "0bcb5595454d5e7675368b58b7f9ac8014aca9ee74d633ca78bbb699463b1459",
+    "review_summary_sha256": "490fea9847a87ac6443e937aa76b8be95ebdc3786dba9c1b8a34a37cac4ca8cc"
+  },
+  "execution_amendment": {
+    "physical_batch_size": 32,
+    "retained_generations": 800000,
+    "padding_generations": 32000,
+    "physical_generations": 832000,
+    "padding_included_in_analysis": false,
+    "statistical_sample_sizes_unchanged": true,
+    "distributional_marginal_equivalence_established": false
+  }
+}

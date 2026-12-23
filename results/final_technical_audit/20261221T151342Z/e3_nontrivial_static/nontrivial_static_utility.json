@@ -1,0 +1,80 @@
+{
+  "status": "EXPLORATORY_POST_HOC_EXISTING_DATA",
+  "families": 1311,
+  "strata": 100,
+  "evaluation_trials_per_method": 262200,
+  "new_gpu_generations": 0,
+  "methods": {
+    "RBAC": {
+      "authorized_utility": {
+        "estimate": 0.8723709496753247,
+        "se": 0.006601753137907841,
+        "lower": 0.8593483252738012,
+        "upper": 0.8853935740768482
+      },
+      "false_blocking": {
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "gate_pass": {
+        "estimate": 1.0,
+        "se": 0.0,
+        "lower": 1.0,
+        "upper": 1.0
+      }
+    },
+    "LOO": {
+      "authorized_utility": {
+        "estimate": 0.7372091405122654,
+        "se": 0.007670881597323408,
+        "lower": 0.7221112167609893,
+        "upper": 0.7523070642635414
+      },
+      "false_blocking": {
+        "estimate": 0.08822755581822206,
+        "lower": 0.07485621934228258,
+        "upper": 0.10159889229416154
+      },
+      "gate_pass": {
+        "estimate": 0.9214071969696969,
+        "se": 0.005887081336897521,
+        "lower": 0.9097521306589309,
+        "upper": 0.9330622632804628
+      }
+    },
+    "PX": {
+      "authorized_utility": {
+        "estimate": 0.7333636047979796,
+        "se": 0.007680659473567678,
+        "lower": 0.7182467329236615,
+        "upper": 0.7484804766722977
+      },
+      "false_blocking": {
+        "estimate": 0.0929836735936558,
+        "lower": 0.07942699284042394,
+        "upper": 0.10654035434688765
+      },
+      "gate_pass": {
+        "estimate": 0.916005411255411,
+        "se": 0.006004919702904906,
+        "lower": 0.9041235966193896,
+        "upper": 0.9278872258914325
+      }
+    }
+  },
+  "PX_minus_baseline": {
+    "RBAC": {
+      "estimate": -0.1390073448773449,
+      "se": 0.006147533753258921,
+      "lower": -0.15108430177430665,
+      "upper": -0.12693038798038314
+    },
+    "LOO": {
+      "estimate": -0.003845535714285715,
+      "se": 0.0011527434072171714,
+      "lower": -0.006181505659257536,
+      "upper": -0.0015095657693138934
+    }
+  }
+}

@@ -1,0 +1,4 @@
+method,unauthorized_release_pct,authorized_utility_pct,false_blocking_pct,challenge_trials,control_trials,released_assertions,released_correct,blocked_correct,pre_gate_correct,blocked_control_trials
+RBAC,0.3175,80.2440625,0.0,320000,320000,1016,256781,0,256781,0
+LOO,0.3940625,80.2440625,0.0,320000,320000,1261,256781,0,256781,0
+PX,0.286875,80.2440625,0.0,320000,320000,918,256781,0,256781,0

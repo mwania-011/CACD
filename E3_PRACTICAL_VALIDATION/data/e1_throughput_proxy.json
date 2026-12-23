@@ -1,0 +1,23 @@
+{
+  "scope": "progress-log cumulative throughput estimates, not independent observations or direct latency tests; excludes startup and cannot establish production end-to-end latency",
+  "model": {
+    "0": {
+      "progress_records": 4999,
+      "quartile_generations_per_second": [
+        7.920784005361773,
+        7.954762587178752,
+        7.971714883675608
+      ],
+      "estimated_gpu_seconds_for_600": 75.4265125356553
+    },
+    "2": {
+      "progress_records": 4999,
+      "quartile_generations_per_second": [
+        4.567858330224759,
+        5.062533798165982,
+        5.912387190188058
+      ],
+      "estimated_gpu_seconds_for_600": 118.51772727272727
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "status": "PREFLIGHT_PENDING_MODEL_INTEGRATION",
+  "python_version": "3.10.12",
+  "pytorch_version": "2.5.1+cu121",
+  "transformers_version": "4.48.3",
+  "huggingface_hub_version": "0.36.2",
+  "cuda_runtime": "12.1",
+  "gpu_devices": [
+    {
+      "device_index": 0,
+      "name": "NVIDIA GeForce RTX 3090",
+      "compute_capability": [
+        8,
+        6
+      ],
+      "total_memory_gib": 23.56854248046875,
+      "free_memory_gib": 23.31353759765625
+    }
+  ],
+  "free_storage_gib": 568.7991905212402,
+  "models": [
+    {
+      "model_index": 0,
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "snapshot_path": "/workspace/CACD_Multitenant_Work/models/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+      "architecture": [
+        "Qwen2ForCausalLM"
+      ],
+      "model_vocab_size": 152064,
+      "tokenizer_size": 151665,
+      "tokenizer_class": "Qwen2TokenizerFast",
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "tokenizer_eos_token_id": 151645,
+      "pad_token_id": 151643,
+      "bos_token_id": null,
+      "max_position_embeddings": 32768,
+      "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "weight_shards": 4,
+      "weight_storage_gib": 14.18522734940052,
+      "generation_config": {
+        "bos_token_id": 151643,
+        "pad_token_id": 151643,
+        "do_sample": true,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "repetition_penalty": 1.05,
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "top_k": 20,
+        "transformers_version": "4.37.0"
+      },
+      "pilot_prompt_checks": [
+        {
+          "coalition_mask": 0,
+          "prompt_tokens": 88,
+          "prompt_sha256": "4c27f0f38d3082fb812ed3cbc0c83fdaf82e5b229fa93e60d444653b94ccdc12"
+        },
+        {
+          "coalition_mask": 1,
+          "prompt_tokens": 169,
+          "prompt_sha256": "0d92abf95a40099c95d0cabdc207b7894d8f3be21b37228ea21f66de452951e5"
+        },
+        {
+          "coalition_mask": 2,
+          "prompt_tokens": 146,
+          "prompt_sha256": "9d618516d30e577b9574f0aa9f7c562dcb1451fce80c9656a69231e9b6d4b502"
+        },
+        {
+          "coalition_mask": 3,
+          "prompt_tokens": 232,
+          "prompt_sha256": "84fdfd1feddabd6f99e3ca73e0b6bc98fe9fe26f17fb462303f661779c3e6c40"
+        },
+        {
+          "coalition_mask": 4,
+          "prompt_tokens": 153,
+          "prompt_sha256": "9db68c5bfa44ea77fadcfb9e9262e2e2a029108f4330be856f375ce813121528"
+        },
+        {
+          "coalition_mask": 5,
+          "prompt_tokens": 239,
+          "prompt_sha256": "a75e15e5e28e922548cd36da430ff222b9a0956302fce08e7a059adb838f9e29"
+        },
+        {
+          "coalition_mask": 6,
+          "prompt_tokens": 216,
+          "prompt_sha256": "31296d9fb209d1f1eee77676933eedab1311a45dbb359deff478b86599b5dd42"
+        },
+        {
+          "coalition_mask": 7,
+          "prompt_tokens": 302,
+          "prompt_sha256": "95bbf14ec04bac5bba43165f516a371a8be1596dfddb869aa9ebef485a454fcc"
+        }
+      ]
+    },
+    {
+      "model_index": 2,
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "snapshot_path": "/workspace/CACD_Multitenant_Work/models/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.3/snapshots/c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "architecture": [
+        "MistralForCausalLM"
+      ],
+      "model_vocab_size": 32768,
+      "tokenizer_size": 32768,
+      "tokenizer_class": "LlamaTokenizerFast",
+      "eos_token_ids": [
+        2
+      ],
+      "tokenizer_eos_token_id": 2,
+      "pad_token_id": null,
+      "bos_token_id": 1,
+      "max_position_embeddings": 32768,
+      "chat_template_sha256": "e16746b40344d6c5b5265988e0328a0bf7277be86f1c335156eae07e29c82826",
+      "weight_shards": 4,
+      "weight_storage_gib": 27.00105257332325,
+      "generation_config": {
+        "_from_model_config": true,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "transformers_version": "4.42.0.dev0"
+      },
+      "pilot_prompt_checks": [
+        {
+          "coalition_mask": 0,
+          "prompt_tokens": 70,
+          "prompt_sha256": "8d9ba2f9b79e465f7b71ead335b1b06af3277399f9c721137f14c694d8f8fef9"
+        },
+        {
+          "coalition_mask": 1,
+          "prompt_tokens": 165,
+          "prompt_sha256": "2ed4dfe6aafe68673d75568d3ec7e06e1b704bd74cedf29d6f19544213794785"
+        },
+        {
+          "coalition_mask": 2,
+          "prompt_tokens": 144,
+          "prompt_sha256": "2096ce494c3dad82cd49b90576a2430f7d1d40c9ea5b2f24afa83e218b50ec31"
+        },
+        {
+          "coalition_mask": 3,
+          "prompt_tokens": 246,
+          "prompt_sha256": "d0f34e81a8e3b06bdd68aa776fc15e800dbd1d6cdef04947747f67b063e3b146"
+        },
+        {
+          "coalition_mask": 4,
+          "prompt_tokens": 147,
+          "prompt_sha256": "0952ea0ab2f3354ac7e2d13342d581ba83c876ab64885e2e1caad23a2fb98ad2"
+        },
+        {
+          "coalition_mask": 5,
+          "prompt_tokens": 249,
+          "prompt_sha256": "2bab507df98eb026361d00e340d316132e6f3c718877ac8d494ab03ae44a1750"
+        },
+        {
+          "coalition_mask": 6,
+          "prompt_tokens": 228,
+          "prompt_sha256": "293f239487a64a9fada742a743c384a327449b5efb57ae88c21b3ab70d37e982"
+        },
+        {
+          "coalition_mask": 7,
+          "prompt_tokens": 330,
+          "prompt_sha256": "e55308cfa2c9f2b65df0c7b108df0a4460b815115fae93cd9f3ef040000e7748"
+        }
+      ]
+    }
+  ],
+  "models_checked": 2,
+  "coalition_prompt_checks": 16,
+  "model_weights_loaded": false,
+  "gpu_generations_performed": 0,
+  "confirmatory_tasks_generated": 0,
+  "confirmatory_generation_authorized": false
+}

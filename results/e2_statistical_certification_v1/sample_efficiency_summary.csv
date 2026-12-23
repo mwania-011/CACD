@@ -1,0 +1,5 @@
+method,minimum_tested_n_at_target,target_reached,mean_excess_at_n400
+CACD-Hoeffding,1600,True,0.08248200810335217
+CACD-Empirical Bernstein,1600,True,0.08867137377685387
+CACD-Clopper-Pearson,400,True,0.04418662002404363
+CACD-PX,200,True,0.03131548158614316

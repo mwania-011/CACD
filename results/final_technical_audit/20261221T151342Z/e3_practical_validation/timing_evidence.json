@@ -1,0 +1,193 @@
+{
+  "status": "FINGERPRINT_MATCHED_TIMING_EVIDENCE_FOUND",
+  "searched_files": 84,
+  "skipped": [],
+  "records": [
+    {
+      "model": 1,
+      "partition": 0,
+      "generated": 674700,
+      "seconds": 31020.43783605611,
+      "generations_per_second": 21.750176563135845,
+      "peak_allocated_GiB": 13.783052921295166,
+      "stage_by_full_count_match": "calibration",
+      "sources": [
+        {
+          "file": "/workspace/CACD_EXP_X_INDEPENDENT/E3_release/logs/calibration_mistral.log",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "partition": 1,
+      "generated": 678600,
+      "seconds": 31392.063827983104,
+      "generations_per_second": 21.61692852430719,
+      "peak_allocated_GiB": 13.782434940338135,
+      "stage_by_full_count_match": "calibration",
+      "sources": [
+        {
+          "file": "/workspace/CACD_EXP_X_INDEPENDENT/E3_release/logs/calibration_mistral.log",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "partition": 0,
+      "generated": 674700,
+      "seconds": 22692.897343694698,
+      "generations_per_second": 29.731769803623944,
+      "peak_allocated_GiB": 14.489187717437744,
+      "stage_by_full_count_match": "calibration",
+      "sources": [
+        {
+          "file": "/workspace/CACD_EXP_X_INDEPENDENT/E3_release/logs/calibration_qwen.log",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "partition": 1,
+      "generated": 678600,
+      "seconds": 22974.266934282146,
+      "generations_per_second": 29.537395118683623,
+      "peak_allocated_GiB": 14.488935470581055,
+      "stage_by_full_count_match": "calibration",
+      "sources": [
+        {
+          "file": "/workspace/CACD_EXP_X_INDEPENDENT/E3_release/logs/calibration_qwen.log",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "partition": 0,
+      "generated": 757500,
+      "seconds": 39374.693476316985,
+      "generations_per_second": 19.238245002608583,
+      "peak_allocated_GiB": 13.883624076843262,
+      "stage_by_full_count_match": "evaluation",
+      "sources": [
+        {
+          "file": "/workspace/CACD_EXP_X_INDEPENDENT/E3_release/logs/evaluation_mistral.log",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "partition": 1,
+      "generated": 759500,
+      "seconds": 39985.10823139083,
+      "generations_per_second": 18.99457156911594,
+      "peak_allocated_GiB": 13.927838802337646,
+      "stage_by_full_count_match": "evaluation",
+      "sources": [
+        {
+          "file": "/workspace/CACD_EXP_X_INDEPENDENT/E3_release/logs/evaluation_mistral.log",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "partition": 0,
+      "generated": 763100,
+      "seconds": 29634.29459242709,
+      "generations_per_second": 25.750570765906023,
+      "peak_allocated_GiB": 14.530791759490967,
+      "stage_by_full_count_match": "evaluation",
+      "sources": [
+        {
+          "file": "/workspace/CACD_EXP_X_INDEPENDENT/E3_release/logs/evaluation_qwen.log",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "partition": 1,
+      "generated": 769300,
+      "seconds": 30395.72598294681,
+      "generations_per_second": 25.309479379818313,
+      "peak_allocated_GiB": 14.533948421478271,
+      "stage_by_full_count_match": "evaluation",
+      "sources": [
+        {
+          "file": "/workspace/CACD_EXP_X_INDEPENDENT/E3_release/logs/evaluation_qwen.log",
+          "line": 20
+        }
+      ]
+    }
+  ],
+  "model_stage_summary": [
+    {
+      "model": 0,
+      "stage": "calibration",
+      "status": "FULL_COUNT_MATCHED_LOG_RECORDS",
+      "draws": 1353300,
+      "sum_worker_seconds": 45667.164277976844,
+      "generations_per_worker_second": 29.633983659735005,
+      "estimated_worker_seconds_for_600_at_matched_rate": 20.247024729761403,
+      "max_peak_allocated_GiB": 14.489187717437744
+    },
+    {
+      "model": 0,
+      "stage": "evaluation",
+      "status": "FULL_COUNT_MATCHED_LOG_RECORDS",
+      "draws": 1532400,
+      "sum_worker_seconds": 60030.0205753739,
+      "generations_per_worker_second": 25.527227632312957,
+      "estimated_worker_seconds_for_600_at_matched_rate": null,
+      "max_peak_allocated_GiB": 14.533948421478271
+    },
+    {
+      "model": 1,
+      "stage": "calibration",
+      "status": "FULL_COUNT_MATCHED_LOG_RECORDS",
+      "draws": 1353300,
+      "sum_worker_seconds": 62412.50166403921,
+      "generations_per_worker_second": 21.683155840871276,
+      "estimated_worker_seconds_for_600_at_matched_rate": 27.6712487980666,
+      "max_peak_allocated_GiB": 13.783052921295166
+    },
+    {
+      "model": 1,
+      "stage": "evaluation",
+      "status": "FULL_COUNT_MATCHED_LOG_RECORDS",
+      "draws": 1517000,
+      "sum_worker_seconds": 79359.80170770781,
+      "generations_per_worker_second": 19.11547114983103,
+      "estimated_worker_seconds_for_600_at_matched_rate": null,
+      "max_peak_allocated_GiB": 13.927838802337646
+    }
+  ],
+  "e1_historical_proxy": {
+    "scope": "progress-log cumulative throughput estimates, not independent observations or direct latency tests; excludes startup and cannot establish production end-to-end latency",
+    "model": {
+      "0": {
+        "progress_records": 4999,
+        "quartile_generations_per_second": [
+          7.920784005361773,
+          7.954762587178752,
+          7.971714883675608
+        ],
+        "estimated_gpu_seconds_for_600": 75.4265125356553
+      },
+      "2": {
+        "progress_records": 4999,
+        "quartile_generations_per_second": [
+          4.567858330224759,
+          5.062533798165982,
+          5.912387190188058
+        ],
+        "estimated_gpu_seconds_for_600": 118.51772727272727
+      }
+    }
+  },
+  "scope": "The production timer begins after model loading and calibration prechecks; includes generation and loop/SQLite/review work through integrity check. Sum of worker elapsed seconds, not measured GPU kernel time, energy or end-to-end per-claim latency. Partial/resumed records are retained but never summed into full-stage estimates without continuity evidence; full-count matching is not independent latency measurement."
+}

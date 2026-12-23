@@ -1,0 +1,4 @@
+# Optional. Use the original CUDA/PyTorch environment for regeneration; versions not verified.
+-r requirements.txt
+torch
+transformers

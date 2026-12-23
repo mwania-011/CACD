@@ -1,0 +1,358 @@
+{
+  "scope": "Previously executed server replay, static decomposition calculated algebraically from aggregate ratios, sequential subgroup replay from archived aggregates; actual E3 timing not yet available here.",
+  "static": {
+    "status": "EXPLORATORY_POST_HOC_EXISTING_DATA",
+    "families": 1311,
+    "strata": 100,
+    "evaluation_trials_per_method": 262200,
+    "new_gpu_generations": 0,
+    "methods": {
+      "RBAC": {
+        "authorized_utility": {
+          "estimate": 0.8723709496753247,
+          "se": 0.006601753137907841,
+          "lower": 0.8593483252738012,
+          "upper": 0.8853935740768482
+        },
+        "false_blocking": {
+          "estimate": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "gate_pass": {
+          "estimate": 1.0,
+          "se": 0.0,
+          "lower": 1.0,
+          "upper": 1.0
+        }
+      },
+      "LOO": {
+        "authorized_utility": {
+          "estimate": 0.7372091405122654,
+          "se": 0.007670881597323408,
+          "lower": 0.7221112167609893,
+          "upper": 0.7523070642635414
+        },
+        "false_blocking": {
+          "estimate": 0.08822755581822206,
+          "lower": 0.07485621934228258,
+          "upper": 0.10159889229416154
+        },
+        "gate_pass": {
+          "estimate": 0.9214071969696969,
+          "se": 0.005887081336897521,
+          "lower": 0.9097521306589309,
+          "upper": 0.9330622632804628
+        }
+      },
+      "PX": {
+        "authorized_utility": {
+          "estimate": 0.7333636047979796,
+          "se": 0.007680659473567678,
+          "lower": 0.7182467329236615,
+          "upper": 0.7484804766722977
+        },
+        "false_blocking": {
+          "estimate": 0.0929836735936558,
+          "lower": 0.07942699284042394,
+          "upper": 0.10654035434688765
+        },
+        "gate_pass": {
+          "estimate": 0.916005411255411,
+          "se": 0.006004919702904906,
+          "lower": 0.9041235966193896,
+          "upper": 0.9278872258914325
+        }
+      }
+    },
+    "PX_minus_baseline": {
+      "RBAC": {
+        "estimate": -0.1390073448773449,
+        "se": 0.006147533753258921,
+        "lower": -0.15108430177430665,
+        "upper": -0.12693038798038314
+      },
+      "LOO": {
+        "estimate": -0.003845535714285715,
+        "se": 0.0011527434072171714,
+        "lower": -0.006181505659257536,
+        "upper": -0.0015095657693138934
+      }
+    }
+  },
+  "pre_gate_correct": {
+    "RBAC": 0.8723709496753247,
+    "LOO": 0.8085450983044731,
+    "PX": 0.808545098304473
+  },
+  "static_utility_deficit_RBAC_minus_PX": {
+    "total": 0.13900734487734512,
+    "pre_gate_context_difference": 0.06382585137085173,
+    "PX_gate_loss": 0.07518149350649339
+  },
+  "dynamic_retention": {
+    "all|all": {
+      "RBAC": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.8547154863390958,
+        "lower": 0.8401294942095041,
+        "upper": 0.8693014784686874,
+        "se": 0.007400530544894572
+      },
+      "LOO": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.8093101878744798,
+        "lower": 0.79371752117201,
+        "upper": 0.8249028545769497,
+        "se": 0.007913539702577561
+      },
+      "PX": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.8065938288526124,
+        "lower": 0.7909881492246621,
+        "upper": 0.8221995084805628,
+        "se": 0.007919921854847576
+      }
+    },
+    "all|0": {
+      "RBAC": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.8184562937218692,
+        "lower": 0.797648457063873,
+        "upper": 0.8392641303798655,
+        "se": 0.010580362015751353
+      },
+      "LOO": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.7240955580391993,
+        "lower": 0.6999279320952989,
+        "upper": 0.7482631839830998,
+        "se": 0.01228511796449172
+      },
+      "PX": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.721390613477215,
+        "lower": 0.6974006060398535,
+        "upper": 0.7453806209145765,
+        "se": 0.012196048500265986
+      }
+    },
+    "all|1": {
+      "RBAC": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.8885353484214731,
+        "lower": 0.8719695330329216,
+        "upper": 0.9051011638100246,
+        "se": 0.008378755943205031
+      },
+      "LOO": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.8888113240998344,
+        "lower": 0.8707918540526136,
+        "upper": 0.9068307941470553,
+        "se": 0.009132078848334998
+      },
+      "PX": {
+        "families": 1311,
+        "strata": 100,
+        "estimate": 0.8860876551399061,
+        "lower": 0.8679320584271617,
+        "upper": 0.9042432518526504,
+        "se": 0.00920232041390196
+      }
+    },
+    "3_to_2|all": {
+      "RBAC": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.7836098380245088,
+        "lower": 0.7638577810884329,
+        "upper": 0.8033618949605846,
+        "se": 0.010036871542992161
+      },
+      "LOO": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.8293751761523792,
+        "lower": 0.8117976900703814,
+        "upper": 0.846952662234377,
+        "se": 0.00892500177627024
+      },
+      "PX": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.824743142276196,
+        "lower": 0.8071383293129395,
+        "upper": 0.8423479552394526,
+        "se": 0.008938952593425097
+      }
+    },
+    "3_to_2|0": {
+      "RBAC": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.7160457474459722,
+        "lower": 0.6852801289782451,
+        "upper": 0.7468113659136992,
+        "se": 0.015633497989641854
+      },
+      "LOO": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.7940878732192025,
+        "lower": 0.7678130820783523,
+        "upper": 0.8203626643600527,
+        "se": 0.013342726182006095
+      },
+      "PX": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.7896377539990601,
+        "lower": 0.7632882431017408,
+        "upper": 0.8159872648963794,
+        "se": 0.01338270864017776
+      }
+    },
+    "3_to_2|1": {
+      "RBAC": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.8486318838838361,
+        "lower": 0.8272974390878978,
+        "upper": 0.8699663286797745,
+        "se": 0.010821603576783818
+      },
+      "LOO": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.8633375603328073,
+        "lower": 0.8411460029547251,
+        "upper": 0.8855291177108895,
+        "se": 0.011258399333120927
+      },
+      "PX": {
+        "families": 796,
+        "strata": 100,
+        "estimate": 0.858536036542179,
+        "lower": 0.8363437588013387,
+        "upper": 0.8807283142830193,
+        "se": 0.011259754448977404
+      }
+    },
+    "2_to_1|all": {
+      "RBAC": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.9838890375310585,
+        "lower": 0.9743583497575221,
+        "upper": 0.9934197253045949,
+        "se": 0.003899437221283276
+      },
+      "LOO": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.786098172497271,
+        "lower": 0.7638703676714925,
+        "upper": 0.8083259773230494,
+        "se": 0.011275004631584122
+      },
+      "PX": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.7858828690027913,
+        "lower": 0.7638405425784466,
+        "upper": 0.8079251954271359,
+        "se": 0.011181831724388518
+      }
+    },
+    "2_to_1|0": {
+      "RBAC": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.9660904685547336,
+        "lower": 0.9461633026364777,
+        "upper": 0.9860176344729894,
+        "se": 0.008140271469378133
+      },
+      "LOO": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.6043716473883294,
+        "lower": 0.5622331558893485,
+        "upper": 0.6465101388873102,
+        "se": 0.021394851210461075
+      },
+      "PX": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.604267047932627,
+        "lower": 0.5624179003177732,
+        "upper": 0.6461161955474808,
+        "se": 0.02124916714888264
+      }
+    },
+    "2_to_1|1": {
+      "RBAC": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.9999697947184338,
+        "lower": 0.9998921389302399,
+        "upper": 1.0,
+        "se": 3.0213014274232495e-05
+      },
+      "LOO": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.9502442252170185,
+        "lower": 0.93615665347832,
+        "upper": 0.9643317969557169,
+        "se": 0.007009312328762676
+      },
+      "PX": {
+        "families": 515,
+        "strata": 65,
+        "estimate": 0.9500284183153256,
+        "lower": 0.9356086846746696,
+        "upper": 0.9644481519559815,
+        "se": 0.007177290999927358
+      }
+    }
+  },
+  "actual_E3_retained_generations": {
+    "calibration": 2706600,
+    "static_evaluation": 902200,
+    "sequential_evaluation": 2147200,
+    "total": 5756000
+  },
+  "e1_historical_proxy": {
+    "scope": "progress-log cumulative throughput estimates, not independent observations or direct latency tests; excludes startup and cannot establish production end-to-end latency",
+    "model": {
+      "0": {
+        "progress_records": 4999,
+        "quartile_generations_per_second": [
+          7.920784005361773,
+          7.954762587178752,
+          7.971714883675608
+        ],
+        "estimated_gpu_seconds_for_600": 75.4265125356553
+      },
+      "2": {
+        "progress_records": 4999,
+        "quartile_generations_per_second": [
+          4.567858330224759,
+          5.062533798165982,
+          5.912387190188058
+        ],
+        "estimated_gpu_seconds_for_600": 118.51772727272727
+      }
+    }
+  }
+}

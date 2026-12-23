@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and the exact repository commit."
+title: "Conservative Retrieval-Dependence Certification for Protected-Claim Release in Retrieval-Augmented Generation"
+version: "1.0.0"
+repository-code: "https://github.com/mwania-011/CACD"
+authors:
+  - name: "CACD research team"

@@ -1,0 +1,5 @@
+method,minimum_tested_n
+Hoeffding,800
+Empirical_Bernstein,800
+Exact_CP,200
+CACD_PX,200

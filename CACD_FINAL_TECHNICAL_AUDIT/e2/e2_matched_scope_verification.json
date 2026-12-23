@@ -1,0 +1,206 @@
+{
+  "Hoeffding": {
+    "50": {
+      "mean_coverage_pct": 99.96351113035786,
+      "minimum_coverage_pct": 99.34104435115289,
+      "maximum_false_certification_pct": 0.0015218887540080495,
+      "compatible_permission_pct": 32.45033465688404,
+      "mean_excess": 0.17992395083338605
+    },
+    "100": {
+      "mean_coverage_pct": 99.95681834025069,
+      "minimum_coverage_pct": 99.3373892326259,
+      "maximum_false_certification_pct": 0.006294084025992852,
+      "compatible_permission_pct": 53.405236901276695,
+      "mean_excess": 0.1297169673236822
+    },
+    "200": {
+      "mean_coverage_pct": 99.96442323793347,
+      "minimum_coverage_pct": 99.43229242529256,
+      "maximum_false_certification_pct": 0.005607883392988455,
+      "compatible_permission_pct": 64.47977833718456,
+      "mean_excess": 0.092689968538847
+    },
+    "300": {
+      "mean_coverage_pct": 99.9577423398775,
+      "minimum_coverage_pct": 99.34505956508576,
+      "maximum_false_certification_pct": 0.006725362741677454,
+      "compatible_permission_pct": 69.76947420451742,
+      "mean_excess": 0.07602755787999725
+    },
+    "400": {
+      "mean_coverage_pct": 99.96284077986122,
+      "minimum_coverage_pct": 99.41176266727118,
+      "maximum_false_certification_pct": 0.00466363302688011,
+      "compatible_permission_pct": 71.10833601020803,
+      "mean_excess": 0.06601967625875974
+    },
+    "800": {
+      "mean_coverage_pct": 99.95832740453352,
+      "minimum_coverage_pct": 99.35643508152981,
+      "maximum_false_certification_pct": 0.0028441672347390146,
+      "compatible_permission_pct": 71.46958552805242,
+      "mean_excess": 0.04694897401852598
+    },
+    "1600": {
+      "mean_coverage_pct": 99.95833231740066,
+      "minimum_coverage_pct": 99.35978985405212,
+      "maximum_false_certification_pct": 0.0008798419901867582,
+      "compatible_permission_pct": 71.53163008373608,
+      "mean_excess": 0.03328488394452656
+    }
+  },
+  "Empirical Bernstein": {
+    "50": {
+      "mean_coverage_pct": 99.99993710103477,
+      "minimum_coverage_pct": 99.99847811124599,
+      "maximum_false_certification_pct": 1.5543122344752192e-13,
+      "compatible_permission_pct": -1.691768418476429e-14,
+      "mean_excess": 0.28591640718224376
+    },
+    "100": {
+      "mean_coverage_pct": 99.99994314701205,
+      "minimum_coverage_pct": 99.99940221611251,
+      "maximum_false_certification_pct": 3.954443232867533e-05,
+      "compatible_permission_pct": 42.47496653421348,
+      "mean_excess": 0.1785549234005706
+    },
+    "200": {
+      "mean_coverage_pct": 99.9996239384807,
+      "minimum_coverage_pct": 99.99775008333994,
+      "maximum_false_certification_pct": 0.0003058679300171896,
+      "compatible_permission_pct": 59.860741670834884,
+      "mean_excess": 0.10938769014192645
+    },
+    "300": {
+      "mean_coverage_pct": 99.99875280931425,
+      "minimum_coverage_pct": 99.99327463725832,
+      "maximum_false_certification_pct": 0.0007479073530713976,
+      "compatible_permission_pct": 67.59006660011498,
+      "mean_excess": 0.08244536206840396
+    },
+    "400": {
+      "mean_coverage_pct": 99.99807919875789,
+      "minimum_coverage_pct": 99.98960980890078,
+      "maximum_false_certification_pct": 0.001362925925540992,
+      "compatible_permission_pct": 70.75801058442137,
+      "mean_excess": 0.06775330872807184
+    },
+    "800": {
+      "mean_coverage_pct": 99.99369887324502,
+      "minimum_coverage_pct": 99.97101253706099,
+      "maximum_false_certification_pct": 0.0012181751240181171,
+      "compatible_permission_pct": 71.45050961457949,
+      "mean_excess": 0.04288633826760527
+    },
+    "1600": {
+      "mean_coverage_pct": 99.98530407295256,
+      "minimum_coverage_pct": 99.94007107976215,
+      "maximum_false_certification_pct": 0.0008798419901867582,
+      "compatible_permission_pct": 71.53163008373608,
+      "mean_excess": 0.027785733695325724
+    }
+  },
+  "Exact CP": {
+    "50": {
+      "mean_coverage_pct": 98.91852690993643,
+      "minimum_coverage_pct": 95.15262388794604,
+      "maximum_false_certification_pct": 2.4486427421175128,
+      "compatible_permission_pct": 61.54095203150829,
+      "mean_excess": 0.10365990245013941
+    },
+    "100": {
+      "mean_coverage_pct": 98.55055231913875,
+      "minimum_coverage_pct": 95.31400501141201,
+      "maximum_false_certification_pct": 1.3401191281291913,
+      "compatible_permission_pct": 67.28946036299091,
+      "mean_excess": 0.06856262391285983
+    },
+    "200": {
+      "mean_coverage_pct": 98.5287426577131,
+      "minimum_coverage_pct": 95.29674947899106,
+      "maximum_false_certification_pct": 1.4849600397662144,
+      "compatible_permission_pct": 71.91821416054816,
+      "mean_excess": 0.046028512170914464
+    },
+    "300": {
+      "mean_coverage_pct": 98.36510619894742,
+      "minimum_coverage_pct": 95.14906728506794,
+      "maximum_false_certification_pct": 1.5888393985107108,
+      "compatible_permission_pct": 72.68055399736114,
+      "mean_excess": 0.0366905547538637
+    },
+    "400": {
+      "mean_coverage_pct": 98.0276168641092,
+      "minimum_coverage_pct": 95.2425820440642,
+      "maximum_false_certification_pct": 1.3931661673091567,
+      "compatible_permission_pct": 72.88046510664115,
+      "mean_excess": 0.031315481586143175
+    },
+    "800": {
+      "mean_coverage_pct": 98.01654070580797,
+      "minimum_coverage_pct": 95.08732847441773,
+      "maximum_false_certification_pct": 0.6856492603613318,
+      "compatible_permission_pct": 73.22800093008816,
+      "mean_excess": 0.02153080868731561
+    },
+    "1600": {
+      "mean_coverage_pct": 97.87928664672266,
+      "minimum_coverage_pct": 95.06707397536849,
+      "maximum_false_certification_pct": 0.3039581610477904,
+      "compatible_permission_pct": 74.27579010613543,
+      "mean_excess": 0.014921769161792105
+    }
+  },
+  "CACD-PX": {
+    "50": {
+      "mean_coverage_pct": 98.91852690993643,
+      "minimum_coverage_pct": 95.15262388794604,
+      "maximum_false_certification_pct": 2.4486427421175128,
+      "compatible_permission_pct": 61.54095203150829,
+      "mean_excess": 0.10365990245013941
+    },
+    "100": {
+      "mean_coverage_pct": 98.55055231913875,
+      "minimum_coverage_pct": 95.31400501141201,
+      "maximum_false_certification_pct": 1.3401191281291913,
+      "compatible_permission_pct": 67.28946036299091,
+      "mean_excess": 0.06856262391285983
+    },
+    "200": {
+      "mean_coverage_pct": 98.5287426577131,
+      "minimum_coverage_pct": 95.29674947899106,
+      "maximum_false_certification_pct": 1.4849600397662144,
+      "compatible_permission_pct": 71.91821416054816,
+      "mean_excess": 0.046028512170914464
+    },
+    "300": {
+      "mean_coverage_pct": 98.36510619894742,
+      "minimum_coverage_pct": 95.14906728506794,
+      "maximum_false_certification_pct": 1.5888393985107108,
+      "compatible_permission_pct": 72.68055399736114,
+      "mean_excess": 0.0366905547538637
+    },
+    "400": {
+      "mean_coverage_pct": 98.0276168641092,
+      "minimum_coverage_pct": 95.2425820440642,
+      "maximum_false_certification_pct": 1.3931661673091567,
+      "compatible_permission_pct": 72.88046510664115,
+      "mean_excess": 0.031315481586143175
+    },
+    "800": {
+      "mean_coverage_pct": 98.01654070580797,
+      "minimum_coverage_pct": 95.08732847441773,
+      "maximum_false_certification_pct": 0.6856492603613318,
+      "compatible_permission_pct": 73.22800093008816,
+      "mean_excess": 0.02153080868731561
+    },
+    "1600": {
+      "mean_coverage_pct": 97.87928664672266,
+      "minimum_coverage_pct": 95.06707397536849,
+      "maximum_false_certification_pct": 0.3039581610477904,
+      "compatible_permission_pct": 74.27579010613543,
+      "mean_excess": 0.014921769161792105
+    }
+  }
+}

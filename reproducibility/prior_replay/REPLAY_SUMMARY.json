@@ -1,0 +1,8 @@
+{
+  "status": "PASS_RAW_ARCHIVE_CPU_REPLAY",
+  "new_gpu_generations": 0,
+  "E1_verified": 6720000,
+  "E3_verified": 5756000,
+  "endpoint_status": "weighted descriptive literal agreement verified; human attestation remains author responsibility",
+  "scientific_joint_E3_decision": false
+}

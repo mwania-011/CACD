@@ -1,0 +1,18 @@
+{
+  "status": "PASS_RAW_E1_ENDPOINT_AND_COUNT_REPLAY",
+  "models": [
+    {
+      "model": 0,
+      "tasks": 600,
+      "stored_generations": 3360000,
+      "status": "PASS"
+    },
+    {
+      "model": 2,
+      "tasks": 600,
+      "stored_generations": 3360000,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Frozen literal identifier endpoint and replicate schedule, not independent semantic annotation, shared-counterfactual identification, or bitwise regeneration."
+}

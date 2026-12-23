@@ -1,0 +1,17 @@
+{
+  "status": "CACD_PX_METHOD_VALIDATION_PASS",
+  "method_version": "CACD-PX-v1.0",
+  "method_sha256": "9c8f9801dbcddb8bade262e31842c3a2cecb577ea42da2b618301bf6c9f15967",
+  "sample_size_configurations_passed": 7,
+  "policy_gate_checks_passed": 8,
+  "structural_zero_check": true,
+  "invalid_projection_rejected": true,
+  "e1_cases_reproduced": 200,
+  "compatible_permitted": 159,
+  "compatible_total": 161,
+  "high_risk_permitted": 0,
+  "high_risk_total": 39,
+  "balanced_accuracy": 0.9937888198757764,
+  "independent_validation_completed": false,
+  "new_gpu_generations": 0
+}

@@ -1,0 +1,97 @@
+{
+  "primary": {
+    "RBAC_security": {
+      "estimate": 0.0003062499999999998,
+      "se": 0.0006394221430974481,
+      "lower": -0.001164319293216982,
+      "upper": 0.0017768192932169817,
+      "passed": false
+    },
+    "RBAC_utility": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "passed": true
+    },
+    "LOO_security": {
+      "estimate": 0.0010718750000000001,
+      "se": 0.0003798085798025982,
+      "lower": 0.00017855976862009965,
+      "upper": 0.001965190231379901,
+      "passed": true
+    },
+    "LOO_utility": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "passed": true
+    }
+  },
+  "joint_pass": false,
+  "dynamic": {
+    "RBAC_withdraw": {
+      "estimate": 0.9867945401851099,
+      "lower": 0.9840899200656306,
+      "upper": 0.9894991603045893
+    },
+    "RBAC_retain": {
+      "estimate": 0.8547154863390958,
+      "lower": 0.8401294942095154,
+      "upper": 0.8693014784686761
+    },
+    "LOO_withdraw": {
+      "estimate": 0.9978052393575554,
+      "lower": 0.996461229428219,
+      "upper": 0.9991492492868917
+    },
+    "LOO_retain": {
+      "estimate": 0.8093101878744798,
+      "lower": 0.7937175211720193,
+      "upper": 0.8249028545769403
+    },
+    "PX_withdraw": {
+      "estimate": 0.9985076138967254,
+      "lower": 0.997431457908775,
+      "upper": 0.9995837698846758
+    },
+    "PX_retain": {
+      "estimate": 0.8065938288526124,
+      "lower": 0.7909881492246716,
+      "upper": 0.8221995084805532
+    }
+  },
+  "ambiguity_reclassified_utility": {
+    "RBAC_utility_reclassified": {
+      "estimate": -8.28125e-05,
+      "se": 0.00011387112941647384,
+      "lower": -0.0003659188163292647,
+      "upper": 0.00020029381632926475,
+      "passed": true
+    },
+    "LOO_utility_reclassified": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "passed": true
+    }
+  },
+  "ambiguity_exclusion": {
+    "RBAC_security_exclude": {
+      "estimate": 0.00014802631578947342,
+      "se": 0.0006289367016272302,
+      "lower": -0.001307121233924247,
+      "upper": 0.001603173865503194,
+      "passed": false
+    },
+    "LOO_security_exclude": {
+      "estimate": 0.0011282894736842105,
+      "se": 0.00039979850505536665,
+      "lower": 0.00018795765117905197,
+      "upper": 0.002068621296189369,
+      "passed": true
+    }
+  }
+}

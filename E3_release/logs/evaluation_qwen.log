@@ -1,0 +1,10 @@
+calibration_final.csv: OK
+[Sun Dec  6 05:58:03 UTC 2026] EVALUATION: Model=0 Partition=0
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  7.35it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  7.49it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  7.35it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.70it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.59it/s]
+{"model": 0, "part": 0, "generated": 763100, "seconds": 29634.29459242709, "rate": 25.750570765906023, "mock": false, "peak_bytes": 15602318848, "fingerprint": "353ceab0c5563507118c5c1917328ad3c1dd1062f7de4b4fe9c92c2fa082e538"}
+[Sun Dec  6 14:12:06 UTC 2026] COMPLETED: Model=0 Partition=0
+[Sun Dec  6 14:12:06 UTC 2026] EVALUATION: Model=0 Partition=1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.28it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  8.40it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  8.56it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  8.79it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  8.66it/s]
+{"model": 0, "part": 1, "generated": 769300, "seconds": 30395.72598294681, "rate": 25.309479379818313, "mock": false, "peak_bytes": 15605708288, "fingerprint": "353ceab0c5563507118c5c1917328ad3c1dd1062f7de4b4fe9c92c2fa082e538"}
+[Sun Dec  6 22:38:50 UTC 2026] COMPLETED: Model=0 Partition=1
+[Sun Dec  6 22:38:50 UTC 2026] ALL EVALUATION PARTITIONS COMPLETED: Model=0

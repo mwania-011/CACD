@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CACD protected and generated artifacts
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+PRIVATE_key.csv
+reviewer_*.csv
+*review*final.csv
+calibration_final.csv
+evaluation_final.csv
+final_labels.csv
+*adjudication*.csv
+manifest.jsonl
+/raw/
+/restricted/
+/reproduced_figures/
+CACD_CORE_V1.tar.gz
+CACD_RAW_V1.tar.gz
+CACD_REVIEW_V1.tar.gz
