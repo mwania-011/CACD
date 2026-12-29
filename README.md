@@ -16,9 +16,10 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python reproducibility/replay.py
 python reproducibility/replay.py --exact --figures ./reproduced_figures
+python reproducibility/supplementary.py --outdir ./reproduced_supplementary
 ```
 
-On Windows PowerShell activate with `.venv\Scripts\Activate.ps1`. The dependencies in requirements.txt are the tested CPU replay versions (Python 3.12); the original GPU dependency environment is separate. The second command also regenerates the exact probability grid and the six figure panels/filesets; it can take several minutes. Plot render bytes can vary with font/backend/platform; numerical replay is checked at declared tolerance.
+On Windows PowerShell activate with `.venv\Scripts\Activate.ps1`. The dependencies in requirements.txt are the tested CPU replay versions (Python 3.12); the original GPU dependency environment is separate. The second command also regenerates the exact probability grid and the six figure panels/filesets; it can take several minutes. Plot render bytes can vary with font/backend/platform; numerical replay is checked at declared tolerance. The supplementary command independently rebuilds Tables S1–S7 from public case/family counts, reruns the paired bootstrap and exact binomial enumeration, and writes seven CSV tables, a combined Markdown document, and a JSON verification receipt to the selected output directory. It requires no model weights or GPU and does not regenerate original responses or restricted eligibility labels.
 
 ## Contents
 
