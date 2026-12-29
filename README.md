@@ -2,7 +2,7 @@
 
 **Conservative Retrieval-Dependence Certification for Protected-Claim Release in Retrieval-Augmented Generation**
 
-This is the private reproducibility staging repository for the CACD-PX-v1.0 manuscript. The frozen implementation uses two prospectively fixed retrieval interventions, one-sided Clopper–Pearson marginal limits, and a conservative positive counterfactual-dependence bound. Default settings: 95% confidence, threshold 0.20, 300 retained generations per distinct intervention. Claim and history authorization remain external gates.
+This is the public reproducibility repository accompanying the CACD-PX-v1.0 manuscript. The frozen implementation uses two prospectively fixed retrieval interventions, one-sided Clopper–Pearson marginal limits, and a conservative positive counterfactual-dependence bound. Default settings: 95% confidence, threshold 0.20, 300 retained generations per distinct intervention. Claim and history authorization remain external gates.
 
 ## Quick start (CPU replay)
 
@@ -37,20 +37,27 @@ On Windows PowerShell activate with `.venv\Scripts\Activate.ps1`. The dependenci
 
 Internal experiment identifiers are retained only to preserve traceability to existing artifacts. The manuscript uses descriptive experimental headings.
 
+## Execution specifications
+
+- Both evaluated models use bfloat16 precision, eager attention, temperature 0.7 and top-p 0.9.
+- E1 uses keyed marginal sampling streams, batch size 4 and a maximum of 64 generated tokens. The configuration and pinned model revisions are in [`E1_C_FINAL_COMPARATIVE/run.py`](E1_C_FINAL_COMPARATIVE/run.py).
+- E3 uses fixed seed namespaces, batch size 8 and a maximum of 32 generated tokens. The configuration and pinned model revisions are in [`E3_release/production.py`](E3_release/production.py) and [`E3_release/runner.py`](E3_release/runner.py); worker logs are in [`E3_release/logs/`](E3_release/logs/).
+- The frozen method checksum is recorded in [`protocol/CACD_PX_METHOD_FROZEN_V1.json`](protocol/CACD_PX_METHOD_FROZEN_V1.json).
+
 ## Evidence scope
 
 - Comparative certification: 6,720,000 retained generations, 1,200 model–task configurations; fixed reference constructed from independent marginal samples. The observed zero high-risk permissions is not a population leakage guarantee.
 - Statistical certification: exact binomial enumeration, 12,138 original-allocation and 8,092 matched-allocation evaluations, no model generation. CACD-PX is equivalent to matched exact Clopper–Pearson, not a distinct exact interval.
-- Policy-aware release: 5,756,000 retained generations across 1,600 families. Primary security improvement over directional LOO was supported; the RBAC superiority contrast and joint superiority were not established. Utility equivalence in fully authorized controls does not imply equivalence under strict projections; the existing-data strict-projection analysis is exploratory.
+- Policy-aware release: 5,756,000 retained generations across 1,600 families. Primary security improvement over directional LOO was supported; statistical superiority over RBAC was not established, and the joint four-comparison objective was not met. Utility noninferiority in fully authorized controls does not imply equivalent utility under strict projections; the existing-data strict-projection analysis is exploratory.
 - Across the final comparative and policy evaluations, 12,476,000 retained generations; no new generations were performed to build this repository.
 - Earlier raw replay receipts are included as evidence of the separate full archive audit. The endpoint receipt is descriptive and does not authenticate human reviewer provenance.
 
 ## Raw and restricted overlays
 
-The staged repository is designed to reproduce reported aggregate analyses, not to regenerate every original response out of the box. Raw SQLite databases, original text-bearing task manifests, individual review labels, sample keys and author approvals are deliberately not tracked here. The intact verified core archive (including original manifests), raw overlay and restricted review overlay remain with the authors. Full raw replay and exact inference regeneration require those authorized artifacts and the original environment. Original raw-replay scripts are preserved for use on that workspace; their required overlays are not supplied by this repository. The aggregate replay does not rerun ambiguity-label sensitivity or establish independent reviewer provenance. No redistribution authorization is implied.
+The public repository supports reproduction of the reported aggregate analyses. Full regeneration of the original responses requires the authorized research artifacts and original execution environment. Raw SQLite databases, original text-bearing task manifests, individual review labels, sample keys and author approvals are deliberately not tracked here. The intact verified core archive (including original manifests), raw overlay and restricted review overlay remain with the authors. Full raw replay and exact inference regeneration require those authorized artifacts and the original environment. Original raw-replay scripts are preserved for use on that workspace; their required overlays are not supplied by this repository. The aggregate replay does not rerun ambiguity-label sensitivity or establish independent reviewer provenance. No redistribution authorization is implied.
 
 Source archive: CACD_CORE_V1.tar.gz, SHA-256 `46db2df5a90e77c831f73b8f4d2c8f3b491dfe58a35ca14cffab1e75e45021e9`. All 242 core members were verified against its receipt before selection. The repository SHA256SUMS covers the staged files, including gzip payloads. ARCHIVE_MANIFEST.json records original and stored hashes for selected archive files. The corrected certification diagram and derived metadata are separately identified additions.
 
 ## Citation and release
 
-This repository is private pending author, dataset/model redistribution, and disclosure checks. Cite the immutable release/DOI when it is published; a private repository URL is not yet a publicly accessible reproducibility link. The manuscript author list and license must be confirmed by the authors before formal release. No license has been selected at this stage.
+The repository is publicly accessible at https://github.com/mwania-011/CACD and can be cloned for aggregate-result replay. Cite the manuscript and the repository commit used for reproduction; cite an immutable release or DOI if one is subsequently published. Public visibility does not grant redistribution rights for restricted data, model assets, individual annotations, or other third-party materials. No repository license has been selected at this stage.
