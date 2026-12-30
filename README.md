@@ -62,3 +62,7 @@ Source archive: CACD_CORE_V1.tar.gz, SHA-256 `46db2df5a90e77c831f73b8f4d2c8f3b49
 ## Citation and release
 
 The repository is publicly accessible at https://github.com/mwania-011/CACD and can be cloned for aggregate-result replay. Cite the manuscript and the repository commit used for reproduction; cite an immutable release or DOI if one is subsequently published. Public visibility does not grant redistribution rights for restricted data, model assets, individual annotations, or other third-party materials. No repository license has been selected at this stage.
+
+## Submission-era reproducibility snapshot
+
+The experimental evidence accompanying the 30 December 2026 submission is preserved at the [frozen source commit](https://github.com/mwania-011/CACD/tree/f833c1a6dfe517144600666f410c32094f77c6df). Subsequent archiving and reproducibility infrastructure changes do not revise the method, protocols or experimental results. See [archive and capsule verification](reproducibility/ARCHIVING.md) for the permanent-deposit scope, integrity checks and execution instructions. Dataset and capsule identifiers will be recorded here after their respective records have been published.
