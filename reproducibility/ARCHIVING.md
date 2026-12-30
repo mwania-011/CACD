@@ -34,4 +34,10 @@ python reproducibility/supplementary.py --outdir ./reproduced_supplementary
 
 ## Deposit status
 
-A permanent dataset deposit and Code Ocean capsule publication require deposited-record identifiers and the authors' confirmed rights and license selections. The local capsule run does not constitute a Code Ocean platform verification. Only registered identifiers will be linked from this repository; no DOI has been asserted here.
+The versioned aggregate dataset was published on Zenodo on 30 December 2026 under CC BY 4.0. The version-specific DOI [10.5281/zenodo.25790157](https://doi.org/10.5281/zenodo.25790157) was verified to resolve to the public record and the displayed archive MD5 matched the verified local ZIP. The [concept DOI](https://doi.org/10.5281/zenodo.25790156) identifies the collection of versions; use the version-specific DOI for exact reproduction.
+
+- File: `CACD_PX_Aggregate_Dataset_v1.0.0.zip`.
+- MD5: `208cea511ce9ba74702626cd5d6d650c`.
+- SHA-256 of prepared archive: `df81d0d3d3ecd7ce4e5cb96e53577fc8ff2be52444c331e34b04ef0b71a0a20a`.
+
+The Code Ocean capsule has passed local replay; platform verification and publication are pending. The dataset license does not assign a code-repository license or authorize release of restricted materials.

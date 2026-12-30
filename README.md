@@ -61,8 +61,20 @@ Source archive: CACD_CORE_V1.tar.gz, SHA-256 `46db2df5a90e77c831f73b8f4d2c8f3b49
 
 ## Citation and release
 
-The repository is publicly accessible at https://github.com/mwania-011/CACD and can be cloned for aggregate-result replay. Cite the manuscript and the repository commit used for reproduction; cite an immutable release or DOI if one is subsequently published. Public visibility does not grant redistribution rights for restricted data, model assets, individual annotations, or other third-party materials. No repository license has been selected at this stage.
+The repository is publicly accessible at https://github.com/mwania-011/CACD and can be cloned for aggregate-result replay. Cite the associated manuscript and the repository commit used for reproduction, together with the version-specific dataset DOI below. Public visibility does not grant redistribution rights for restricted data, model assets, individual annotations, or other third-party materials. No repository license has been selected at this stage.
 
 ## Submission-era reproducibility snapshot
 
-The experimental evidence accompanying the 30 December 2026 submission is preserved at the [frozen source commit](https://github.com/mwania-011/CACD/tree/f833c1a6dfe517144600666f410c32094f77c6df). Subsequent archiving and reproducibility infrastructure changes do not revise the method, protocols or experimental results. See [archive and capsule verification](reproducibility/ARCHIVING.md) for the permanent-deposit scope, integrity checks and execution instructions. Dataset and capsule identifiers will be recorded here after their respective records have been published.
+The experimental evidence accompanying the 30 December 2026 submission is preserved at the [frozen source commit](https://github.com/mwania-011/CACD/tree/f833c1a6dfe517144600666f410c32094f77c6df). Subsequent archiving and reproducibility infrastructure changes do not revise the method, protocols or experimental results. See [archive and capsule verification](reproducibility/ARCHIVING.md) for the permanent-deposit scope, integrity checks and execution instructions. The Code Ocean capsule identifier will be recorded here after its publication.
+
+## Published dataset
+
+- **Version 1.0.0 (30 December 2026):** [10.5281/zenodo.25790157](https://doi.org/10.5281/zenodo.25790157)
+- **All versions (concept DOI):** [10.5281/zenodo.25790156](https://doi.org/10.5281/zenodo.25790156)
+- **Dataset archive:** `CACD_PX_Aggregate_Dataset_v1.0.0.zip` (54 unchanged data/protocol files and four documentation files).
+- **Archive integrity:** MD5 `208cea511ce9ba74702626cd5d6d650c`; SHA-256 `df81d0d3d3ecd7ce4e5cb96e53577fc8ff2be52444c331e34b04ef0b71a0a20a`.
+- **Dataset license:** CC BY 4.0, as specified by the published Zenodo record. This applies to the deposited dataset and does not establish a license for the software repository or restricted overlays.
+
+For exact reproduction, cite the version-specific DOI and frozen source commit above. The data archive contains recorded experimental aggregates, not raw model responses.
+
+**Dataset citation:** V. N. Mwania, H.-J. Kim, and P. Kim, “CACD-PX: Aggregate Experimental Data for Conservative Retrieval-Dependence Certification,” version 1.0.0, Zenodo, dataset, Dec. 30, 2026, doi: 10.5281/zenodo.25790157.

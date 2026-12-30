@@ -1,7 +1,28 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated manuscript and the exact repository commit."
+message: "If you use this software, please cite the associated manuscript and the exact repository commit. Cite the version-specific Zenodo dataset listed under references when using the data."
 title: "Conservative Retrieval-Dependence Certification for Protected-Claim Release in Retrieval-Augmented Generation"
 version: "1.0.0"
 repository-code: "https://github.com/mwania-011/CACD"
 authors:
   - name: "CACD research team"
+
+references:
+  - type: data
+    title: "CACD-PX: Aggregate Experimental Data for Conservative Retrieval-Dependence Certification"
+    authors:
+      - family-names: Mwania
+        given-names: Vincent Ngundi
+        orcid: "https://orcid.org/0009-0006-2998-8237"
+      - family-names: Kim
+        given-names: Hyoung-Ju
+        orcid: "https://orcid.org/0000-0002-3767-9710"
+      - family-names: Kim
+        given-names: Pankoo
+        orcid: "https://orcid.org/0000-0003-0111-5152"
+    publisher:
+      name: Zenodo
+    version: "1.0.0"
+    year: 2026
+    date-published: "2026-12-30"
+    doi: "10.5281/zenodo.25790157"
+    url: "https://doi.org/10.5281/zenodo.25790157"
